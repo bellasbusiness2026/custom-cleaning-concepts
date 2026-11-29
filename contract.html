@@ -96,7 +96,7 @@ Walkthrough. A video walkthrough is free. In person, a mileage fee may apply dep
 </ul>
 <h4><strong>C. Payment &amp; Late Fee Terms</strong></h4>
 <p>Invoices are transmitted electronically. Balances unpaid 15 days after completion of service are subject to a finance charge of <strong>1.5% per month</strong> until paid in full. CCC reserves the right to suspend ongoing recurring services if an invoice remains unpaid more than 15 days after completion of service.<br>
-Deposit. A 20% non-refundable deposit is due to book, paid through the secure payment link or Venmo Business @ccc_htxowner_lucy. Dates are held once CCC confirms receipt of the deposit. The balance is due on completion.</p>
+Deposit. A non-refundable deposit is due to book: $25 (or the full price if the job is under $25) for jobs booked directly on CCC’s website, or 20% of the quoted total for jobs priced by written quote. It is paid through the secure payment link or Venmo Business @ccc_htxowner_lucy. Dates are held once CCC confirms receipt of the deposit. The balance is due on completion.</p>
 <h4><strong>D. Cancellations &amp; Lockout Boundaries</strong></h4>
 <ul>
 <li><strong>Turnover Cancellations:</strong> Client must provide at least <strong>24 hours' advance notice</strong> to cancel or reschedule a scheduled turnover clean. Cancellations made with less than 24 hours' notice will be billed at 50% of the scheduled flat rate.</li>
@@ -307,7 +307,7 @@ Walkthrough. A video walkthrough is free. In person, a mileage fee may apply dep
       var SIGN_ENDPOINT = "https://formspree.io/f/moedjzqr";
       // Optional request log (Google Apps Script web app). Empty = off. See booking/request-log/DEPLOY.md.
       var LOG_ENDPOINT = "";
-      var DOC_VERSION = "CCC Service Contracts & Liability Release Forms (Drive doc, version of Nov 17, 2026)";
+      var DOC_VERSION = "CCC Service Contracts & Liability Release Forms (Drive doc, version of Nov 29, 2026)";
       var REQ_KEY = "ccc-request-id";
 
       var params = new URLSearchParams(window.location.search);
@@ -486,7 +486,7 @@ Walkthrough. A video walkthrough is free. In person, a mileage fee may apply dep
             dl.setAttribute("download", "CCC-signed-agreement-" + reqId + ".html");
             var box = $("done-box"); box.hidden = false;
             if (payOk) {
-              $("done-text").textContent = "Next, pay your 20% deposit on the secure payment page. Your request ID goes with the payment automatically. Right after you pay, you pick your date on Lucille\u2019s calendar. Your date is held once Lucille confirms receipt of your deposit.";
+              $("done-text").textContent = "Next, pay your deposit ($25 for a book-directly job, or 20% for a quoted job) on the secure payment page. Your request ID goes with the payment automatically. Right after you pay, you pick your date on Lucille\u2019s calendar. Your date is held once Lucille confirms receipt of your deposit.";
               $("done-pay").setAttribute("href", payHref(pay));
               $("done-pay").hidden = false;
               $("done-pay-wrap").hidden = false;
