@@ -510,7 +510,6 @@
     <section class="reviews" id="reviews" aria-labelledby="reviews-h">
       <div class="section-head">
         <h2 id="reviews-h">What clients say</h2>
-        <p>Client reviews appear here after they&rsquo;re checked.</p>
       </div>
 
       <!--
@@ -534,14 +533,13 @@
       -->
       <div class="review-list" id="review-list">
       </div>
-      <p class="reviews-empty">No reviews yet. We only post real reviews from real clients, after we check them. Worked with us? Tell us how it went below.</p>
+      <p class="reviews-empty">No reviews yet. We only post real reviews from real clients. Worked with us? Tell us how it went below.</p>
 
       <form id="review-form" class="review-form" method="post" action="https://formspree.io/f/moedjzqr">
         <input type="hidden" name="_subject" value="New review for approval - Custom Cleaning Concepts">
         <input type="hidden" name="Form type" value="Review">
         <input type="text" name="_gotcha" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
         <h3>Share how your job went</h3>
-        <p class="hint review-intro">Reviews appear after we read them.</p>
         <fieldset class="review-fields">
           <legend class="sr-only">Your review</legend>
           <p class="field">
@@ -591,7 +589,6 @@
         <p class="form-actions">
           <button type="submit" class="btn" id="review-btn">Send my review</button>
         </p>
-        <p class="form-note">Reviews are posted after they&rsquo;re checked, so yours won&rsquo;t show up right away.</p>
         <p class="review-status" id="review-status" role="status" aria-live="polite" hidden></p>
       </form>
     </section>
@@ -1695,7 +1692,7 @@
           }).then(function (res) {
             if (res.ok) {
               reviewForm.reset();
-              status.textContent = "Thank you, your review was sent. Lucille reads every review, and yours appears here once she approves it.";
+              status.textContent = "Thank you, your review was sent.";
               status.classList.add("is-ok");
             } else {
               status.textContent = "Your review didn\u2019t send. What you typed is still here, so please try again, or call 346-400-4656.";
