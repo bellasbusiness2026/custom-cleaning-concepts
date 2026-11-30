@@ -132,8 +132,13 @@
       <details class="service reveal" open>
         <summary><span class="svc-title">Lawn care</span><span class="svc-from">from $45<small> per visit</small></span><span class="svc-count" hidden></span><span class="chev" aria-hidden="true"></span></summary>
         <ul class="rates">
-          <li class="rate" data-id="ln-base" data-code="LN-BASE" data-label="Lawn base visit" data-price="from $45" data-unit="per visit, up to 3,000 sq ft" data-section="Lawn care" data-direct="1" data-deposit="25" data-pay="https://buy.stripe.com/14AdR9ehx84E9KB5ps3840i"><span class="rate-name">Lawn base visit <span class="tag">Book directly</span></span><span class="rate-price">from $45</span><span class="rate-unit">per visit, up to 3,000 sq ft</span></li>
-          <li class="rate" data-id="ln-over" data-code="LN-OVER" data-label="Lawn overgrowth (added to the base visit)" data-price="from $0.03" data-unit="per lawn sq ft, added to the base visit" data-section="Lawn care"><span class="rate-name">Lawn overgrowth</span><span class="rate-price">from $0.03</span><span class="rate-unit">per lawn sq ft, added to the base visit</span></li>
+          <li class="group-label">How big is the lawn? Choose one.</li>
+          <li class="rate" data-id="ln-base" data-code="LN-BASE" data-label="Lawn care: small yard" data-price="from $45" data-unit="per visit, up to 3,000 sq ft of lawn" data-section="Lawn care" data-group="lawn" data-direct="1" data-deposit="25" data-pay="https://buy.stripe.com/14AdR9ehx84E9KB5ps3840i"><span class="rate-name">Small yard <span class="tag">Book directly</span></span><span class="rate-price">from $45</span><span class="rate-unit">per visit, up to 3,000 sq ft of lawn</span></li>
+          <li class="rate" data-id="ln-std" data-code="LN-STD" data-label="Lawn care: standard yard" data-price="from $60" data-unit="per visit, 3,001 to 7,000 sq ft of lawn" data-section="Lawn care" data-group="lawn"><span class="rate-name">Standard yard</span><span class="rate-price">from $60</span><span class="rate-unit">per visit, 3,001 to 7,000 sq ft of lawn</span></li>
+          <li class="rate" data-id="ln-lrg" data-code="LN-LRG" data-label="Lawn care: large yard" data-price="from $85" data-unit="per visit, 7,001 to 15,000 sq ft of lawn" data-section="Lawn care" data-group="lawn"><span class="rate-name">Large yard</span><span class="rate-price">from $85</span><span class="rate-unit">per visit, 7,001 to 15,000 sq ft of lawn</span></li>
+          <li class="rate" data-id="ln-xl" data-code="LN-XL" data-label="Lawn care: extra-large yard" data-price="from $125" data-unit="per visit, 15,001 to 30,000 sq ft of lawn; over 30,000 by quote" data-section="Lawn care" data-group="lawn"><span class="rate-name">Extra-large yard</span><span class="rate-price">from $125</span><span class="rate-unit">per visit, 15,001 to 30,000 sq ft of lawn; over 30,000 by quote</span></li>
+          <li class="group-label">Also available</li>
+          <li class="rate" data-id="ln-over" data-code="LN-OVER" data-label="Lawn overgrowth (added on top of any yard size)" data-price="from $0.03" data-unit="per lawn sq ft, added on top of any yard size" data-section="Lawn care"><span class="rate-name">Lawn overgrowth</span><span class="rate-price">from $0.03</span><span class="rate-unit">per lawn sq ft, added on top of any yard size</span></li>
         </ul>
       </details>
         </section>
@@ -294,10 +299,10 @@
                 <span class="hint">Up to 3,000 sq ft is $425. Larger houses are quoted.</span>
               </p>
 
-              <p class="field" data-for="ln-base ln-over">
-                <label for="lot">Lawn: lot size</label>
+              <p class="field" data-for="ln-base ln-std ln-lrg ln-xl ln-over">
+                <label for="lot">Lawn: size of the lawn</label>
                 <input id="lot" name="Lawn lot size" type="text" autocomplete="off">
-                <span class="hint">For example, 6,000 sq ft or a quarter acre.</span>
+                <span class="hint">Size is the grass that gets mowed, not the lot or the house. For example, 6,000 sq ft or a quarter acre.</span>
               </p>
             </fieldset>
 
@@ -469,7 +474,7 @@
       </ol>
 
       <h3 class="path-h">Simple jobs: book directly, no walkthrough</h3>
-      <p class="path-note">Direct booking fits single-item pickup, Airbnb turnovers, a lawn base visit, and handyman work ($70 an hour, 2-hour minimum). Anything else starts with a walkthrough (free by video, or in person, where a mileage fee may apply depending on distance) and a written quote.</p>
+      <p class="path-note">Direct booking fits single-item pickup, Airbnb turnovers, a small-yard lawn visit (up to 3,000 sq ft of lawn), and handyman work ($70 an hour, 2-hour minimum). Anything else starts with a walkthrough (free by video, or in person, where a mileage fee may apply depending on distance) and a written quote.</p>
       <ol class="steps">
         <li class="reveal">
           <span class="step-num">1</span>
@@ -596,7 +601,7 @@
         </details>
         <details class="faq-item reveal">
           <summary>Which jobs can I book directly?</summary>
-          <div class="faq-a">Single-item pickup, Airbnb turnovers, a lawn base visit (lots up to 3,000 sq ft), and handyman repair at $70 an hour with a 2-hour minimum ($140). These have a fixed posted rate. Everything else starts with a walkthrough and a written quote. For a direct booking, you pay the $25 deposit on a secure checkout page, confirm your receipt with your request ID, and then pick your date and time once Lucille confirms it.</div>
+          <div class="faq-a">Single-item pickup, Airbnb turnovers, a small-yard lawn visit (up to 3,000 sq ft of lawn), and handyman repair at $70 an hour with a 2-hour minimum ($140). These have a fixed posted rate. Everything else starts with a walkthrough and a written quote. For a direct booking, you pay the $25 deposit on a secure checkout page, confirm your receipt with your request ID, and then pick your date and time once Lucille confirms it.</div>
         </details>
         <details class="faq-item reveal">
           <summary>Is the walkthrough free?</summary>
@@ -1146,8 +1151,8 @@
       { label: "Repairs", ids: ["hm-repair"] }, { label: "Painting walls", ids: ["hm-paint"] }, { label: "Both", ids: ["hm-repair", "hm-paint"] }] },
     wash: { label: "Power washing", q: "What needs washing?", opts: [
       { label: "Driveway, patio, or walkway", ids: ["pw-flat"] }, { label: "The outside of the house", ids: ["pw-house"] }, { label: "Both", ids: ["pw-flat", "pw-house"] }] },
-    lawn: { label: "Lawn care", q: "How big is the lawn?", opts: [
-      { label: "Up to 3,000 sq ft", ids: ["ln-base"] }, { label: "Bigger or overgrown", ids: ["ln-base", "ln-over"] }, { label: "Not sure", ids: ["ln-base"] }] }
+    lawn: { label: "Lawn care", q: "How big is the lawn (the grass that gets mowed)?", opts: [
+      { label: "Up to 3,000 sq ft", ids: ["ln-base"] }, { label: "3,001 to 7,000 sq ft", ids: ["ln-std"] }, { label: "7,001 to 15,000 sq ft", ids: ["ln-lrg"] }, { label: "15,001 to 30,000 sq ft", ids: ["ln-xl"] }, { label: "Over 30,000 sq ft", ids: ["ln-xl"] }, { label: "Not sure", ids: ["ln-std"] }] }
   };
 
   var quizBody = $("#quiz-body");
